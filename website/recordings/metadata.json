@@ -1,0 +1,23 @@
+[
+  {
+    "id": "97b22fc1bd4d476c8a82954a8724c967",
+    "filename": "97b22fc1bd4d476c8a82954a8724c967.wav",
+    "created_at": "2026-11-23T17:39:36.196136+00:00",
+    "duration_seconds": 5.0,
+    "size_bytes": 160044
+  },
+  {
+    "id": "fd49e9eebb474a7e9e8648a321f3c92e",
+    "filename": "fd49e9eebb474a7e9e8648a321f3c92e.wav",
+    "created_at": "2026-11-23T17:39:13.127722+00:00",
+    "duration_seconds": 5.0,
+    "size_bytes": 160044
+  },
+  {
+    "id": "b7a45b9174cf48b38757de1c6508f3b6",
+    "filename": "b7a45b9174cf48b38757de1c6508f3b6.wav",
+    "created_at": "2026-11-23T17:38:34.642486+00:00",
+    "duration_seconds": 5.0,
+    "size_bytes": 160044
+  }
+]

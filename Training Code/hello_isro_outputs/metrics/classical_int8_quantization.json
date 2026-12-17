@@ -1,0 +1,7 @@
+{
+  "float_accuracy": 0.9010416666666666,
+  "int8_accuracy": 0.90625,
+  "float_macro_f1": 0.9059726953719359,
+  "int8_macro_f1": 0.9112604979341404,
+  "prediction_agreement": 0.9947916666666666
+}
